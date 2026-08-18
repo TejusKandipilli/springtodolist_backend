@@ -11,7 +11,7 @@ import java.util.List;
 import java.util.Optional;
 
 @RestController
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = "https://spring-todo-jet.vercel.app/")
 public class TaskController {
     @Autowired
     private TaskRepository taskRepository;
